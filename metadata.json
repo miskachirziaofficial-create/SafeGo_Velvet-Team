@@ -1,0 +1,6 @@
+{
+  "name": "SafeGo",
+  "description": "Prototipe Aplikasi Ojek Online Berfokus Keamanan dengan preferensi gender driver, rekomendasi driver personalisasi, tawar-menawar harga, dan Safety Score.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
